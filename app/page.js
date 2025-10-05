@@ -20,22 +20,22 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white text-gray-900">
       {/* Navbar */}
-       <header className="flex justify-between items-center px-8 py-4 border-b bg-white/80 backdrop-blur-md sticky top-0 z-50">
-      <div className="flex items-center">
-        <Image
-          src="/logo.jpg"
-          alt="Logo"
-          width={100}   
-          height={20}   
-          className="object-contain"
-        /> 
-        <h2 className="text-2xl font-bold text-blue-700">Ai Online Learning</h2>
-      </div>
-      <div>
-        <UserButton afterSignOutUrl="/" />
-      </div>
-      
-    </header>
+      <header className="flex justify-between items-center px-8 py-4 border-b bg-white/80 backdrop-blur-md sticky top-0 z-50">
+        <div className="flex items-center">
+          <Image
+            src="/logo.jpg"
+            alt="Logo"
+            width={100}
+            height={20}
+            className="object-contain"
+          />
+          <h2 className="text-2xl font-bold text-blue-700">Ai Online Learning</h2>
+        </div>
+        <div>
+          <UserButton afterSignOutUrl="/" />
+        </div>
+
+      </header>
       {/* Hero Section */}
       <section className="relative flex flex-col items-center justify-center text-center px-6 py-24 md:py-40 bg-gradient-to-r from-blue-200 to-indigo-200">
         <motion.img
@@ -60,11 +60,15 @@ export default function Home() {
           </p>
           <div className="flex justify-center gap-4">
             <Link href={'/workspace'}>
-            <Button className="text-lg px-6 py-3">Get Started</Button>
+              <Button className="text-lg px-6 py-3">Get Started</Button>
             </Link>
-            <Button variant="outline" className="text-lg px-6 py-3">
-              <PlayCircle className="w-5 h-5 mr-2" /> Watch Demo
-            </Button>
+            <a href="https://devloperfolio.netlify.app/" target="_blank"
+              rel="noopener noreferrer">
+              <Button variant="outline" className="text-lg px-6 py-3">
+                <PlayCircle className="w-5 h-5 mr-2" /> About Us
+              </Button>
+            </a>
+
           </div>
         </motion.div>
       </section>
@@ -133,12 +137,12 @@ export default function Home() {
         <motion.div initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6 }} viewport={{ once: true }} className="max-w-2xl mx-auto">
           <h2 className="text-4xl font-bold mb-4">Start Your AI Learning Journey Today</h2>
           <p className="text-lg mb-8 text-blue-100">Join thousands of learners already transforming their future with AI-powered education.</p>
-          
-      <SignInButton>
-  <Button size="lg" className="bg-white text-blue-700 hover:bg-blue-100">
-    Sign Up for Free
-  </Button>
-  </SignInButton>
+
+          <SignInButton>
+            <Button size="lg" className="bg-white text-blue-700 hover:bg-blue-100">
+              Sign Up for Free
+            </Button>
+          </SignInButton>
         </motion.div>
       </section>
     </div>
